@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UPSC Syllabus & Notes Dashboard</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .left, .right {
+      flex: 1 1 400px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+      min-height: 500px;
+    }
+
+    .selector, .note-tabs {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .selector button, .note-tabs button {
+      background: #0984e3;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      margin: 5px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+
+    .selector button:hover, .note-tabs button:hover {
+      background: #74b9ff;
+    }
+
+    .syllabus, .note-section {
+      display: none;
+    }
+
+    .syllabus h2, .note-section h2 {
+      color: #2980b9;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .link-banner {
+      background: #dff9fb;
+      border: 1px solid #7ed6df;
+      padding: 10px 20px;
+      text-align: center;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .link-banner a {
+      text-decoration: none;
+      color: #0984e3;
+      font-weight: bold;
+    }
+
+    textarea {
+      width: 100%;
+      height: 250px;
+      padding: 15px;
+      font-size: 1em;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      resize: vertical;
+      background: #fdfdfd;
+    }
+
+    .image-placeholder {
+      margin-top: 15px;
+      padding: 10px;
+      background: #f1f2f6;
+      border-radius: 6px;
+      text-align: center;
+      font-style: italic;
+      color: #636e72;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📚 UPSC Syllabus & Notes Dashboard</h1>
+
+  <div class="container">
+    <!-- Left Section: Syllabus -->
+    <div class="left">
+      <div class="selector">
+        <button onclick="showSyllabus('geography')">Geography</button>
+        <button onclick="showSyllabus('history')">History</button>
+        <button onclick="showSyllabus('economics')">Economics</button>
+      </div>
+
+      <div id="geography" class="syllabus">
+        <div class="link-banner">
+          📎 Reference: <a href="https://www.studyiq.com/articles/upsc-geography-syllabus/" target="_blank">StudyIQ – UPSC Geography Syllabus</a>
+        </div>
+        <h2>🧭 Geography Syllabus</h2>
+        <ul>
+          <li>Physical Geography: Earth structure, landforms, climate, oceanography</li>
+          <li>Indian Geography: Physiographic divisions, rivers, climate, vegetation</li>
+          <li>Economic Geography: Agriculture, industries, infrastructure</li>
+          <li>Human Geography: Population, migration, urbanization</li>
+          <li>Geophysical phenomena: Earthquakes, tsunamis, cyclones</li>
+        </ul>
+      </div>
+
+      <div id="history" class="syllabus">
+        <h2>📜 History Syllabus</h2>
+        <ul>
+          <li>Ancient India: Indus Valley, Vedic Age, Mauryan & Gupta Empires</li>
+          <li>Medieval India: Delhi Sultanate, Mughal Empire, Bhakti & Sufi Movements</li>
+          <li>Modern India: British rule, freedom struggle, social reform movements</li>
+          <li>World History: Industrial Revolution, World Wars, Colonization & Decolonization</li>
+          <li>Post-Independence India: Integration, policies, major events</li>
+        </ul>
+      </div>
+
+      <div id="economics" class="syllabus">
+        <h2>💰 Economics Syllabus</h2>
+        <ul>
+          <li>Indian Economy: Planning, growth, development, poverty, unemployment</li>
+          <li>Economic Reforms: LPG model, liberalization, privatization, globalization</li>
+          <li>Fiscal Policy: Budgeting, taxation, subsidies</li>
+          <li>Monetary Policy: RBI, inflation, interest rates</li>
+          <li>External Sector: Balance of payments, foreign trade, WTO</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right Section: Notes -->
+    <div class="right">
+      <div class="note-tabs">
+        <button onclick="showNotes('geo-notes')">Geography Notes</button>
+        <button onclick="showNotes('hist-notes')">History Notes</button>
+        <button onclick="showNotes('econ-notes')">Economics Notes</button>
+      </div>
+
+<!-- Right Section: Notes -->
+<div class="right">
+  <div class="note-tabs">
+    <button onclick="showNotes('geo-notes')">Geography Notes</button>
+    <button onclick="showNotes('hist-notes')">History Notes</button>
+    <button onclick="showNotes('econ-notes')">Economics Notes</button>
+  </div>
+
+  <!-- Geography Notes with Class Tabs -->
+  <div id="geo-notes" class="note-section">
+    <h2>🧭 Geography Notes</h2>
+    <div class="note-tabs">
+      <button onclick="showGeoClass('class6')">Class 6</button>
+      <button onclick="showGeoClass('class7')">Class 7</button>
+      <button onclick="showGeoClass('class8')">Class 8</button>
+      <button onclick="showGeoClass('class9')">Class 9</button>
+      <button onclick="showGeoClass('class10')">Class 10</button>
+      <button onclick="showGeoClass('class11')">Class 11</button>
+      <button onclick="showGeoClass('class12')">Class 12</button>
+    </div>
+
+<div id="class6" class="geo-class">
+  <h3>📘 Class 6 Geography</h3>
+  <textarea placeholder="Write Class 6 notes here..."></textarea>
+  <div class="image-placeholder">
+    <img src="F:\New folder" alt="Class 6 Map" style="max-width:100%; border-radius:8px;">
+  </div>
+</div>
+
+    <div id="class7" class="geo-class">
+      <h3>📗 Class 7 Geography</h3>
+      <textarea placeholder="Write Class 7 notes here..."></textarea>
+      <div class="image-placeholder">🖼️ Link or embed Class 7 image notes here.</div>
+    </div>
+
+    <div id="class8" class="geo-class">
+      <h3>📙 Class 8 Geography</h3>
+      <textarea placeholder="Write Class 8 notes here..."></textarea>
+      <div class="image-placeholder">🖼️ Link or embed Class 8 image notes here.</div>
+    </div>
+
+    <div id="class9" class="geo-class">
+      <h3>📕 Class 9 Geography</h3>
+      <textarea placeholder="Write Class 9 notes here..."></textarea>
+      <div class="image-placeholder">🖼️ Link or embed Class 9 image notes here.</div>
+    </div>
+
+    <div id="class10" class="geo-class">
+      <h3>📔 Class 10 Geography</h3>
+      <textarea placeholder="Write Class 10 notes here..."></textarea>
+      <div class="image-placeholder">🖼️ Link or embed Class 10 image notes here.</div>
+    </div>
+
+    <div id="class11" class="geo-class">
+      <h3>📓 Class 11 Geography</h3>
+      <textarea placeholder="Write Class 11 notes here..."></textarea>
+      <div class="image-placeholder">🖼️ Link or embed Class 11 image notes here.</div>
+    </div>
+
+    <div id="class12" class="geo-class">
+      <h3>📒 Class 12 Geography</h3>
+      <textarea placeholder="Write Class 12 notes here..."></textarea>
+      <div class="image-placeholder">🖼️ Link or embed Class 12 image notes here.</div>
+    </div>
+  </div>
+
+  <!-- History Notes -->
+  <div id="hist-notes" class="note-section">
+    <h2>📜 History Notes</h2>
+    <textarea placeholder="Write your History notes here..."></textarea>
+    <div class="image-placeholder">🖼️ Link or embed your History image notes here.</div>
+  </div>
+
+  <!-- Economics Notes -->
+  <div id="econ-notes" class="note-section">
+    <h2>💰 Economics Notes</h2>
+    <textarea placeholder="Write your Economics notes here..."></textarea>
+    <div class="image-placeholder">🖼️ Link or embed your Economics image notes here.</div>
+  </div>
+</div>
+
+<!-- Add this to your <style> section -->
+<style>
+  .geo-class {
+    display: none;
+    margin-top: 20px;
+  }
+</style>
+
+<!-- ✅ Script Tag -->
+<script>
+  function showSyllabus(subject) {
+    const subjects = ['geography', 'history', 'economics'];
+    subjects.forEach(id => {
+      document.getElementById(id).style.display = (id === subject) ? 'block' : 'none';
+    });
+  }
+
+  function showNotes(noteId) {
+    const notes = ['geo-notes', 'hist-notes', 'econ-notes'];
+    notes.forEach(id => {
+      document.getElementById(id).style.display = (id === noteId) ? 'block' : 'none';
+    });
+  }
+
+  function showGeoClass(classId) {
+    const classes = ['class6', 'class7', 'class8', 'class9', 'class10', 'class11', 'class12'];
+    classes.forEach(id => {
+      document.getElementById(id).style.display = (id === classId) ? 'block' : 'none';
+    });
+  }
+
+  // Default view on page load
+  showSyllabus('geography');
+  showNotes('geo-notes');
+  showGeoClass('class6');
+</script>
+
+
+      <div id="hist-notes" class="note-section">
+        <h2>📜 History Notes</h2>
+        <textarea placeholder="Write your History notes here..."></textarea>
+        <div class="image-placeholder">🖼️ You can link or embed your History image notes here.</div>
+      </div>
+
+      <div id="econ-notes" class="note-section">
+        <h2>💰 Economics Notes</h2>
+        <textarea placeholder="Write your Economics notes here..."></textarea>
+        <div class="image-placeholder">🖼️ You can link or embed your Economics image notes here.</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showSyllabus(subject) {
+      const subjects = ['geography', 'history', 'economics'];
+      subjects.forEach(id => {
+        document.getElementById(id).style.display = (id === subject) ? 'block' : 'none';
+      });
+    }
+
+    function showNotes(noteId) {
+      const notes = ['geo-notes', 'hist-notes', 'econ-notes'];
+      notes.forEach(id => {
+        document.getElementById(id).style.display = (id === noteId) ? 'block' : 'none';
+      });
+    }
+
+    // Default view
+    showSyllabus('geography');
+    showNotes('geo-notes');
+  </script>
+
+</body>
+</html>
